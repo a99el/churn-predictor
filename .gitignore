@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[oc]
+*.pyc
+*.egg-info
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+
+# macOS
+.DS_Store
+
+# Claude Code internals
+.claude/
+CLAUDE.md
+
+# Data — keep the source CSV, exclude everything else in data/
+data/*
+!data/telco_churn.csv
+
+# Generated splits — large arrays, recreated by preprocessing
+models/*.npy
+
+# Intermediate trained models (large, recreated by training)
+models/logistic_regression.pkl
+models/random_forest.pkl
+models/xgboost.pkl
+models/*_threshold.pkl
+
+# Final artefacts (best_model.pkl, shap_explainer.pkl, feature_names.pkl) are tracked
+
+# Test / IDE caches
+.pytest_cache/
+
+# Streamlit test logs
+streamlit_test*.log
